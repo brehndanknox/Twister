@@ -31,6 +31,8 @@ It’s transparent, structured, and intellectually honest — a teardown engine 
 
 🖥️ UI Preview
 
+![Twister UI](./twister-ui.png)
+
 Here’s Twister mid-analysis:
 
 The left panel shows the multi-agent pipeline updating live as each agent completes.

@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --storm-bg: #0a0e13;
+  --storm-panel: #0d1117;
+  --radar-green: #00ff6a;
+  --radar-cyan: #00d4ff;
+}
+
+body {
+  background: var(--storm-bg);
+  color: #e6edf3;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--storm-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c2432;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d3748;
+}
+
+/* Agent status indicators */
+.agent-active {
+  position: relative;
+}
+
+.agent-active::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 4px;
+  background: var(--radar-green);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--radar-green);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Radar scan line effect */
+.radar-scan {
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 255, 106, 0.1) 50%,
+    transparent 100%
+  );
+  animation: scanMove 3s linear infinite;
+}
+
+@keyframes scanMove {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+/* Glowing text for active states */
+.glow-text {
+  text-shadow: 0 0 10px currentColor;
+}

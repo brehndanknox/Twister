@@ -31,7 +31,7 @@ It’s transparent, structured, and intellectually honest — a teardown engine 
 
 🖥️ UI Preview
 
-![Twister UI](./twister-ui.png)
+![Twister UI](Public/twister-ui.png)
 
 Here’s Twister mid-analysis:
 
